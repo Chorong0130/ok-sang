@@ -1,0 +1,24 @@
+# runtime data (feedback, logs, tunnel url)
+backend/data/
+data/
+*.log
+*-url.txt
+damta-tunnel-url.txt
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# local secrets / config
+.env
+.env.*
+config.json
+
+# editors / os
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
